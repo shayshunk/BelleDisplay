@@ -1,0 +1,26 @@
+[project]
+name = "belledisplay"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shashank Jayakumar", email = "shayjayakumar@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pyside6>=6.12.1",
+    "pyvista>=0.49.3",
+    "pyvistaqt>=0.14.2",
+]
+
+[project.scripts]
+belledisplay = "belledisplay:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
